@@ -1,0 +1,883 @@
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    height: 1500px;
+    background-color: #141414;
+    font-family: 'Zalando Sans Expanded', sans-serif;
+}
+
+nav {
+    padding: 0 40px;
+    position: sticky;
+    top: 0;
+    border-bottom: 2px solid #323232;
+    z-index: 1500;
+    background-color: #141414;
+    height: 80px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+nav span {
+    justify-self: flex-start;
+    align-self: center;
+}
+
+ul a {
+    text-decoration: none;
+    color: #ccc0cb;
+    font-weight: 700;
+    font-size: 22px;
+    padding: 26.4px 40px;
+    transition: 0.15s linear;
+    position: relative;
+}
+
+ul a:hover {
+    background-color: #323232;
+    text-shadow: 0 0 10px #ff00ff;
+
+}
+
+ul a::after {
+    display: none;
+    position: absolute;
+    content: "";
+    width: 50%;
+    height: 2px;
+    background-color: #AAA0F0;
+    bottom: 25%;
+    left: 25%;
+}
+
+ul a:hover::after,
+ul a:focus::after {
+    display: block;
+    color: #9b8bf6;
+
+}
+
+ul .home::after {
+    display: block;
+}
+
+.home {
+    font-weight: 900;
+    text-shadow: 0 0 10px #ff00ff;
+}
+
+nav img {
+    margin-right: 10px;
+    /* width: 40px; */
+    cursor: pointer;
+    transition: 0.3s;
+    /* animation: rocket 3  s ease 0s infinite; */
+}
+
+@keyframes rocket {
+
+    0%,
+    100% {
+        rotate: 0deg;
+        padding: 0 0;
+    }
+
+    50% {
+        rotate: -45deg;
+        padding-bottom: 30px;
+    }
+
+}
+
+nav img:hover {
+    rotate: -45deg;
+}
+
+
+.letter {
+    text-shadow: 0 0 10px #f486f4;
+    color: #C878C8;
+    font-weight: 700;
+    font-size: 35px;
+    cursor: default;
+    transition: color 0.3s;
+    transition: font-size 0.3s ease-in-out;
+}
+
+.logo {
+    padding-left: 70px;
+    display: flex;
+    width: 142px;
+    margin-left: auto;
+    margin-right: 250px;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo:hover span {
+    font-size: 30px;
+    transition: 0.3s ease;
+    opacity: 0.8;
+    filter: blur(1px);
+}
+
+.logo span:hover {
+    font-size: 48px;
+    padding: 0px 5px;
+    opacity: 1;
+    transition: 0.3 ease;
+    filter: blur(0);
+
+}
+
+.space {
+    padding: 0 50px 0 0;
+    left: 20%;
+    /* position: absolute; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.circle {
+    height: 50px;
+    width: 50px;
+    border: 1px solid white;
+    border-radius: 50%;
+    position: relative;
+    animation: circular 4s linear infinite;
+}
+
+.core {
+    position: absolute;
+    height: 15px;
+    width: 15px;
+    border-radius: 50px;
+    background: radial-gradient(circle, #ff0, #f90);
+    box-shadow: 0px 0px 12px 5px rgb(255, 255, 0);
+    left: 16.7px;
+    top: 16.7px;
+}
+
+.circle::before {
+
+    content: "";
+    height: 15px;
+    width: 15px;
+    display: block;
+    border-radius: 50%;
+    background-color: aqua;
+    box-shadow: 0 0 12px 2px aqua;
+}
+
+@keyframes circular {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.solar-system {
+    top: 100px;
+    left: 60%;
+    position: absolute;
+    width: 480px;
+    height: 480px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: scale(0.8);
+    transform-origin: top right;
+
+}
+
+.sun {
+    width: 60px;
+    height: 60px;
+    background: radial-gradient(circle, #ff0, #f90);
+    border-radius: 50%;
+    box-shadow: 0 0 30px #f90;
+    position: absolute;
+    z-index: 3;
+}
+
+.earth {
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    animation: circular 4.15s linear infinite;
+}
+
+.earth::before {
+    position: absolute;
+    content: "";
+    top: -7.5px;
+    left: 50%;
+    height: 15px;
+    width: 15px;
+    display: block;
+    border-radius: 50%;
+    background: radial-gradient(circle, #2271b3, #0d2c4a);
+    box-shadow: 0 0 12px 3px rgba(34, 113, 179, 0.5);
+}
+
+.عطارد {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    animation: circular 1s linear infinite;
+}
+
+.عطارد::before {
+    position: absolute;
+    content: "";
+    top: -7.5px;
+    left: 50%;
+    height: 6px;
+    width: 6px;
+    display: block;
+    border-radius: 50%;
+    background: radial-gradient(circle, #bbb, #777);
+    box-shadow: 0 0 8px 1px rgba(187, 187, 187, 0.4);
+}
+
+.الزهرة {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    animation: circular 2.55s linear infinite;
+}
+
+.الزهرة::before {
+    position: absolute;
+    content: "";
+    top: -7.5px;
+    left: 50%;
+    height: 8px;
+    width: 8px;
+    display: block;
+    border-radius: 50%;
+    background: radial-gradient(circle, #e3bb76, #a17438);
+    box-shadow: 0 0 10px 2px rgba(227, 187, 118, 0.3);
+}
+
+.mars {
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    animation: circular 7.81s linear infinite;
+}
+
+.mars::before {
+    position: absolute;
+    content: "";
+    top: -7.5px;
+    left: 50%;
+    height: 12px;
+    width: 12px;
+    display: block;
+    border-radius: 50%;
+    background: radial-gradient(circle, #e27b58, #8e3214);
+    box-shadow: 0 0 10px 2px rgba(226, 123, 88, 0.4);
+}
+
+.jupi {
+    position: absolute;
+    width: 330px;
+    height: 330px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    animation: circular 49.2s linear infinite;
+}
+
+.jupi::before {
+    position: absolute;
+    content: "";
+    top: -7.5px;
+    left: 50%;
+    height: 30px;
+    width: 30px;
+    display: block;
+    border-radius: 50%;
+    background: radial-gradient(circle, #d39c7e, #7b513a);
+    box-shadow: 0 0 15px 3px rgba(211, 156, 126, 0.2);
+}
+
+.saturn {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    animation: circular 122.2s linear infinite;
+}
+
+.saturn::before {
+    position: absolute;
+    content: "";
+    top: -7.5px;
+    left: 50%;
+    height: 25px;
+    width: 25px;
+    display: block;
+    border-radius: 50%;
+    background: radial-gradient(circle, #dfd195, #a48d44);
+    box-shadow: 0 0 15px 3px rgba(223, 209, 149, 0.2);
+}
+
+.uranus {
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    animation: circular 697s linear infinite;
+}
+
+.uranus::before {
+    position: absolute;
+    content: "";
+    top: -7.5px;
+    left: 50%;
+    height: 20px;
+    width: 20px;
+    display: block;
+    border-radius: 50%;
+    background: radial-gradient(circle, #b2e1e5, #4d949b);
+    box-shadow: 0 0 12px 2px rgba(178, 225, 229, 0.4);
+}
+
+.nepton {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    animation: circular 1367s linear infinite;
+}
+
+.nepton::before {
+    position: absolute;
+    content: "";
+    top: -7.5px;
+    left: 50%;
+    height: 18px;
+    width: 18px;
+    display: block;
+    border-radius: 50%;
+    background: radial-gradient(circle, #4b70dd, #162a7a);
+    box-shadow: 0 0 12px 2px rgba(75, 112, 221, 0.4);
+}
+
+section {
+    background-color: #323232;
+    height: 80vh;
+    margin-top: 50px;
+    display: flex;
+    border-radius: 10px;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding-left: 5%;
+    padding-top: 5%;
+    position: relative;
+    overflow: hidden;
+}
+
+section h1 {
+    font-size: 60px;
+    font-weight: 900;
+    color: #fff;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    max-width: 600px;
+    line-height: 1.1;
+    text-shadow: 0 0 20px rgba(170, 160, 240, 0.5);
+
+}
+
+section p {
+    font-size: 25px;
+    color: #ccc0cb;
+    max-width: 500px;
+    margin-bottom: 30px;
+    line-height: 1.7em;
+}
+
+section p span {
+    text-shadow: 0 0 20px rgba(170, 160, 240, 0.5);
+    font-weight: 900;
+    color: #fff;
+}
+
+.hero-link {
+    display: inline-block;
+    text-decoration: none;
+    padding: 15px 40px;
+    background: transparent;
+    border: 2px solid #AAA0F0;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(170, 160, 240, 0.2);
+    cursor: pointer;
+}
+
+.hero-link:hover {
+    background-color: #AAA0F0;
+    color: #110a1c;
+    box-shadow: 0 0 25px #AAA0F0;
+    transform: translateY(-3px);
+}
+
+
+.hero-link:active {
+    transform: translateY(1px);
+}
+
+section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 70%;
+    height: 100%;
+    background-image:
+        radial-gradient(1px 1px at 20px 30px, #eee, rgba(0, 0, 0, 0)),
+        radial-gradient(1px 1px at 40px 70px, #fff, rgba(0, 0, 0, 0)),
+        radial-gradient(2px 2px at 90px 40px, #ddd, rgba(0, 0, 0, 0));
+    background-size: 200px 200px;
+    animation: stars-twinkle 4s ease-in-out infinite;
+    opacity: 0.3;
+    z-index: 0;
+}
+
+.planets {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin: 50px 0px;
+    background-color: #323232;
+    border-radius: 12px;
+    height: auto;
+    padding-top: 50px;
+}
+
+.card {
+    
+    position: relative;
+    background-color: #110A1C;
+    border: 1px solid #110A1C;
+    width: 400px;
+    height: auto;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 0px 30px 50px;
+    transition: 0.3s ease-in-out;
+    text-overflow: ellipsis;
+    display: flex;
+}
+
+.card img {
+    width: 40%;
+    height: auto;
+}
+
+.card-content {
+    padding: 0px 5px 0 5px;
+    margin-top: 5px;
+    margin-bottom: 0px;
+}
+
+.card-content h3 {
+    color: #CCC0CB;
+    font-size: 27px;
+    font-weight: 900;
+    margin-bottom: 0px;
+}
+
+.card-content p {
+
+    color: rgba(0, 0, 0, 0.7);
+    line-height: 1.3em;
+    transition: 0.3s;
+    ;
+}
+
+.btn {
+    position: absolute;
+    bottom: 0px;
+    right: 0;
+    display: inline-block;
+    background-color: #9C748C;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+
+
+
+.btn a {
+    text-decoration: none;
+    display: inline-block;
+    padding: 10px 18px;
+    color: #f0f0f0;
+}
+
+.btn:hover {
+    padding: 4px 7px;
+    transition: 0.15s;
+    font-weight: 700;
+    box-shadow: 5px 5px 5px #110a1c;
+}
+
+
+
+.card:hover {
+    box-shadow: 5px 5px black;
+}
+
+.card:hover .btn,
+.card:hover .btn-a {
+    background-color: #222;
+    color: #AD6DB6;
+    text-shadow: 0 0 5px;
+}
+
+.card:hover p {
+    color: rgba(0, 0, 0, 1);
+}
+
+.planets::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background-image:
+        radial-gradient(1px 1px at 20px 30px, #eee, rgba(0, 0, 0, 0)),
+        radial-gradient(1px 1px at 40px 70px, #fff, rgba(0, 0, 0, 0)),
+        radial-gradient(2px 2px at 90px 40px, #ddd, rgba(0, 0, 0, 0));
+    background-size: 200px 200px;
+    opacity: 0.3;
+    z-index: 0;
+}
+
+.card {
+    background-color: #110A1C;
+    border: 1px solid #2C1C66;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.4s ease;
+}
+
+.card:hover {
+    box-shadow: 0 10px 30px rgba(173, 109, 182, 0.3);
+    transform: translateY(-10px);
+    filter: blur(0);
+}
+
+.card {
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+.planets:has(.card:hover) .card:not(:hover){
+    filter: blur(2px);
+    opacity: 0.8;
+    transform: scale(0.95);
+}
+/* .planets .card:hover {
+    filter: blur(0);
+    opacity: 1;
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(173, 109, 182, 0.4);
+} */
+
+.card h3 {
+    color: #CCC0CB;
+}
+
+.card-btn {
+    background-color: #9C748C;
+    color: white;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.card-btn:hover {
+    background-color: #AD6DB6;
+    box-shadow: 0 0 15px #AD6DB6;
+}
+
+.footer {
+    background: rgba(17, 10, 28, 0.9); 
+    padding: 60px 10% 20px;
+    border-top: 1px solid rgba(170, 160, 240, 0.2);
+    color: #CCC0CB;
+    margin-top: 50px;
+}
+
+.base {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.box h3 {
+    color: #AD6DB6;
+    margin-bottom: 20px;
+}
+
+.box ul {
+    list-style: none;
+}
+
+.box li {
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.box li:hover {
+    color: #fff;
+    transform: translateX(5px); 
+}
+
+.btn1 {
+    background: rgba(170, 160, 240, 0.1);
+    border: 1px solid #AAA0F0;
+    color: #fff;
+    padding: 10px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.btn1:hover {
+    background: #AAA0F0;
+    box-shadow: 0 0 15px #AAA0F0;
+}
+
+.brand {
+    font-size: 2rem;
+    color: #fff;
+    text-shadow: 0 0 10px #AD6DB6;
+}
+
+.El-Balf {
+    font-size: 0.8rem;
+    opacity: 0.5;
+    display: block;
+    margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+    .base {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 1024px) {
+    section {
+        height: auto; 
+        padding-bottom: 50px;
+        flex-direction: column; 
+        align-items: center;
+        text-align: center;
+        padding-left: 0;
+    }
+
+    section h1 {
+        font-size: 45px;
+        margin: 0 auto 20px;
+    }
+
+    section p {
+        margin: 0 auto 30px;
+        font-size: 20px;
+    }
+
+    .solar-system {
+        position: relative; 
+        top: 20px;
+        left: 0;
+        transform: scale(0.7);
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 600px) {
+    section h1 {
+        font-size: 32px;
+        max-width: 90%;
+    }
+
+    section p {
+        font-size: 18px;
+        max-width: 90%;
+    }
+
+    .solar-system {
+        transform: scale(0.5);
+        width: 300px; 
+        height: 300px;
+        margin-top: -50px;
+    }
+
+    .hero-link {
+        padding: 12px 30px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 1024px) {
+    nav {
+        padding: 0 15px;
+        justify-content: space-between; 
+    }
+
+    ul a {
+        padding: 15px 20px;
+        font-size: 18px;
+    }
+
+    .logo {
+        margin-left: 0;
+        margin-right: 20px;
+        padding-left: 0;
+    }
+
+    .space {
+        padding: 0 20px 0 0;
+    }
+}
+
+
+@media (max-width: 768px) {
+    nav {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 10px;
+        justify-content: center;
+    }
+
+    nav ul {
+        width: 100%;
+        justify-content: center;
+        margin-bottom: 10px;
+    }
+
+    ul a {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+
+    .space {
+        display: none; 
+    }
+
+    .logo {
+        margin: 5px auto;
+        width: auto;
+    }
+
+    .letter {
+        font-size: 24px; 
+    }
+
+    nav img {
+        width: 30px;
+        margin: 0;
+    }
+}
+
+.music-control {
+    position: fixed;
+    top:65px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 15px;
+    margin: 20px;
+    z-index: 4;
+}
+
+#play,#pause {
+    background: transparent;
+    color: #fff;
+    border: 2px solid #8e44ad;
+    padding: 10px 25px;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    border-radius: 5px;
+    position: relative;
+    transition: 0.3s ;
+    box-shadow: 0 0 10px rgba(142, 68, 173, 0.3);
+}
+
+
+#play:hover,#pause:hover {
+    background: #8e44ad;
+    color: white;
+    box-shadow: 0 0 20px #8e44ad, 0 0 40px #8e44ad; 
+    transform: translateY(-3px);
+}
+
+#play:active,#pause:active {
+    transform: translateY(1px);
+}
+
+#play {
+    border-color: #00d2ff; 
+    box-shadow: 0 0 10px rgba(0, 210, 255, 0.3);
+}
+
+#play:hover {
+    background: #00d2ff;
+    box-shadow: 0 0 20px #00d2ff, 0 0 40px #00d2ff;
+}
+
+#counter-text {
+    color: white;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+#count {
+    font-weight: bold;
+    color: #8e44ad;
+    transition: all 0.2s ease;
+    display: inline-block;
+}
